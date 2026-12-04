@@ -11,15 +11,15 @@ import { baseUrl } from './sitemap'
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: 'Next.js Portfolio Starter',
-    template: '%s | Next.js Portfolio Starter',
+    default: 'skywalkerwhack',
+    template: '%s | skywalkerwhack',
   },
-  description: 'This is my portfolio.',
+  description: '自学系统底层与网络的老派互联网爱好者：写过小文件系统、搭过论坛，玩收音机和电键，也收集电影与音乐。',
   openGraph: {
-    title: 'My Portfolio',
-    description: 'This is my portfolio.',
+    title: 'skywalkerwhack',
+    description: '自学系统底层与网络的老派互联网爱好者：写过小文件系统、搭过论坛，玩收音机和电键，也收集电影与音乐。',
     url: baseUrl,
-    siteName: 'My Portfolio',
+    siteName: 'skywalkerwhack',
     locale: 'en_US',
     type: 'website',
   },
